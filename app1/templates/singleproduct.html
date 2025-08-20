@@ -44,16 +44,16 @@
 
         <div class="collapse navbar-collapse" id="navbarsFurni">
           <ul class="custom-navbar-nav navbar-nav ms-auto mb-2 mb-md-0">
-            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-            <li><a class="nav-link" href="shop.html">Shop</a></li>
-			<li><a class="nav-link" href="about.html">About us</a></li>
-            <li><a class="nav-link" href="services.html">Services</a></li>
-            <li class="nav-item "><a class="nav-link" href="contact.html">Contact us</a></li>
+            <li class="nav-item"><a class="nav-link" href="{% url 'index' %}">Home</a></li>
+            <li><a class="nav-link" href="{% url 'shop' %}">Shop</a></li>
+			<li><a class="nav-link" href="{% url 'about' %}">About us</a></li>
+            <li><a class="nav-link" href="{% url 'services' %}">Services</a></li>
+            <li class="nav-item "><a class="nav-link" href="{% url 'contactus' %}">Contact us</a></li>
           </ul>
 
           <ul class="custom-navbar-cta navbar-nav mb-2 mb-md-0 ms-5">
             <li><a class="nav-link" href="#"><img src="{% static 'images/user.svg' %}" alt="User"></a></li>
-            <li><a class="nav-link" href="cart.html"><img src="{% static 'images/cart.svg' %}" alt="Cart"></a></li>
+            <li><a class="nav-link" href="{% url 'cart' %}"><img src="{% static 'images/cart.svg' %}" alt="Cart"></a></li>
           </ul>
         </div>
       </div>
@@ -68,8 +68,8 @@
               <h1>Single Product</h1>
               <p class="mb-4">We’re here to help! Whether you have questions about your order, need sizing advice, or want to know more about our products, our support team is just a message away. Contact us anytime — we’re committed to providing quick, friendly, and reliable assistance.</p>
               <p>
-                <a href="#" class="btn btn-secondary me-2">Shop Now</a>
-                <a href="#" class="btn btn-white-outline">Explore</a>
+                <a href="{% url 'shop' %}" class="btn btn-secondary me-2">Shop Now</a>
+                <a href="{% url 'about' %}" class="btn btn-white-outline">Explore</a>
               </p>
             </div>
           </div>

@@ -40,18 +40,18 @@
 				<div class="collapse navbar-collapse" id="navbarsFurni">
 					<ul class="custom-navbar-nav navbar-nav ms-auto mb-2 mb-md-0">
 						<li class="nav-item">
-							<a class="nav-link" href="index.html">Home</a>
+							<a class="nav-link" href="{% url 'index' %}">Home</a>
 						</li>
-						<li><a class="nav-link" href="shop.html">Shop</a></li>
-						<li><a class="nav-link" href="about.html">About us</a></li>
+						<li><a class="nav-link" href="{% url 'shop' %}">Shop</a></li>
+						<li><a class="nav-link" href="{% url 'about' %}">About us</a></li>
 						<li class="active"><a class="nav-link" href="services.html">Services</a></li>
 						<!-- <li><a class="nav-link" href="blog.html">Blog</a></li> -->
-						<li><a class="nav-link" href="contact.html">Contact us</a></li>
+						<li><a class="nav-link" href="{% url 'contactus' %}">Contact us</a></li>
 					</ul>
 
 					<ul class="custom-navbar-cta navbar-nav mb-2 mb-md-0 ms-5">
 						<li><a class="nav-link" href="#"><img src="{% static 'images/user.svg' %}"></a></li>
-						<li><a class="nav-link" href="cart.html"><img src="{% static 'images/cart.svg' %}"></a></li>
+						<li><a class="nav-link" href="{% url 'cart' %}"><img src="{% static 'images/cart.svg' %}"></a></li>
 					</ul>
 				</div>
 			</div>
@@ -67,14 +67,20 @@
 							<div class="intro-excerpt">
 								<h1>Services</h1>
 								<p class="mb-4">At Kick’s, we’re committed to delivering top-notch service with every pair. From helping you find the perfect fit to ensuring fast, free delivery and easy returns, we make your sneaker shopping experience smooth and satisfying. Our team is here 24/7 to keep you laced up and confident every step of the way.</p>
-								<p><a href="services.html" class="btn btn-secondary me-2">Service</a><a href="#" class="btn btn-white-outline">Explore</a></p>
+								<p><a href="{% url 'services' %}" class="btn btn-secondary me-2">Service</a><a href="{% url 'about' %}" class="btn btn-white-outline">Explore</a></p>
 							</div>
 						</div>
-						<div class="col-lg-6">
-							<div class="hero-img-wrap">
-								<img src="https://redtape.com/cdn/shop/files/RSO3634_1.jpg?v=1754301935" style="height: 570px; " class="img-fluid">
-							</div>
-						</div>
+						<div class="col-lg-6" style="font-size:60px;">
+    <div class="hero-img-wrap" style="width: 100%;">
+        <img 
+            style="width: 850px; height: 580px; transition: opacity 0.3s ease-in-out;" 
+            src="https://redtape.com/cdn/shop/files/RSO3634_1.jpg?v=1754301935" 
+            onmouseover="this.src='https://images.unsplash.com/photo-1512374382149-233c42b6a83b?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8c2hvZXN8ZW58MHx8MHx8fDA%3D'" 
+            onmouseout="this.src='https://redtape.com/cdn/shop/files/RSO3634_1.jpg?v=1754301935'" 
+            class="img-fluid"
+        >
+    </div>
+</div>
 					</div>
 				</div>
 			</div>
@@ -262,7 +268,7 @@
 
 											<div class="testimonial-block text-center">
 												<blockquote class="mb-5">
-													<p>&ldquo; "I was nervous about ordering online, but Kick’s made it so easy. The size guide was spot-on, and the return process was hassle-free when I swapped for a different color."&rdquo;</p>
+													<p>&ldquo; I was nervous about ordering online, but Kick’s made it so easy. The size guide was spot-on, and the return process was hassle-free when I swapped for a different color.&rdquo;</p>
 												</blockquote>
 
 												<div class="author-info">
@@ -285,7 +291,7 @@
 
 											<div class="testimonial-block text-center">
 												<blockquote class="mb-5">
-													<p>&ldquo;"Absolutely love my new pair from Kick’s! Shipping was super fast, and the shoes came in perfect condition. I’ve already gotten so many compliments!"&rdquo;</p>
+													<p>&ldquo;Absolutely love my new pair from Kick’s! Shipping was super fast, and the shoes came in perfect condition. I’ve already gotten so many compliments!&rdquo;</p>
 												</blockquote>
 
 												<div class="author-info">
@@ -308,7 +314,7 @@
 
 											<div class="testimonial-block text-center">
 												<blockquote class="mb-5">
-													<p>&ldquo;"Hands down the best sneaker store online. Authentic kicks, fresh drops, and 24/7 support? Kick’s is my go-to from now on."&rdquo;</p>
+													<p>&ldquo;Hands down the best sneaker store online. Authentic kicks, fresh drops, and 24/7 support? Kick’s is my go-to from now on.&rdquo;</p>
 												</blockquote>
 
 												<div class="author-info">
